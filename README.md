@@ -14,6 +14,8 @@
 
 ### I'm **Rajkaran** — a developer from **India** who genuinely enjoys building software.
 
+### I'm also an **Open Source Contributor**, contributing to **OpenTelemetry** across [Kotlin](https://github.com/open-telemetry/opentelemetry-kotlin/pulls?q=is%3Apr+author%3ARajkaran-122), [Collector Contrib](https://github.com/open-telemetry/opentelemetry-collector-contrib/pulls?q=is%3Apr+author%3ARajkaran-122), [C++](https://github.com/open-telemetry/opentelemetry-cpp/pulls?q=is%3Apr+author%3ARajkaran-122), and [Demo](https://github.com/open-telemetry/opentelemetry-demo/pulls?q=is%3Apr+author%3ARajkaran-122), working on bug fixes, reliability, and observability.
+
 ### I'm not the **"I know everything"** type. I Google stuff daily. Stack Overflow is my second home. But I learn fast, ship faster, and I don't give up on bugs easily.
 
 </p>
