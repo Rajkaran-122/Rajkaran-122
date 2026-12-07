@@ -6,9 +6,6 @@
 
 Building reliable software, cloud-native infrastructure and developer tools.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-raaj-new.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rajkaran-122)
-[![LeetCode](https://img.shields.io/badge/LeetCode-181717?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/Rajkaran_122/)
 
 </div>
 
