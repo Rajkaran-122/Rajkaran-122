@@ -8,7 +8,9 @@ Building reliable software, cloud-native infrastructure and developer tools.
 
 
 </div>
+
 <div align="center">
+  
 # About me
 </div>
 
@@ -20,6 +22,7 @@ I'm a Computer Science undergraduate and software engineer from India, intereste
 - Open to software engineering opportunities and open-source collaboration.
   
 <div align="center">
+  
 # GitHub activity
 </div>
 
