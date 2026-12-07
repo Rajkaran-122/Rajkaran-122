@@ -8,8 +8,9 @@ Building reliable software, cloud-native infrastructure and developer tools.
 
 
 </div>
-
-## About me
+<div align="center">
+# About me
+</div>
 
 I'm a Computer Science undergraduate and software engineer from India, interested in building scalable backend services, distributed systems and observability infrastructure.
 
@@ -17,8 +18,10 @@ I'm a Computer Science undergraduate and software engineer from India, intereste
 - Experienced in Java, Spring Boot, Python, REST APIs, microservices and cloud-native development.
 - Interested in software reliability, concurrency, system design and performance engineering.
 - Open to software engineering opportunities and open-source collaboration.
-
-## GitHub activity
+  
+<div align="center">
+# GitHub activity
+</div>
 
 <div align="center">
   <img src="./profile/github-stats.svg" alt="GitHub statistics" />
