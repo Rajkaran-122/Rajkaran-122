@@ -8,16 +8,6 @@ Building reliable software, cloud-native infrastructure and developer tools.
 
 </div>
 
-## About me
-
-I'm a Computer Science undergraduate and software engineer from India, interested in building scalable backend services, distributed systems and observability infrastructure.
-
-- Contributing to the OpenTelemetry ecosystem across SDKs, collectors and reference applications.
-- Experienced in Java, Spring Boot, Python, REST APIs, microservices and cloud-native development.
-- Previously worked as a Software Engineering Intern at Sajal Technologies.
-- Interested in software reliability, concurrency, system design and performance engineering.
-- Open to software engineering opportunities and open-source collaboration.
-
 ## Open source engineering
 
 I work on real-world issues in established codebases, focusing on correctness, regression testing, specification compliance and maintainability.
@@ -26,7 +16,6 @@ I work on real-world issues in established codebases, focusing on correctness, r
 | --- | --- |
 | [OpenTelemetry Kotlin](https://github.com/open-telemetry/opentelemetry-kotlin/pulls?q=is%3Apr+author%3ARajkaran-122) | SDK correctness, metrics, context propagation and cross-platform compatibility |
 | [OpenTelemetry Collector Contrib](https://github.com/open-telemetry/opentelemetry-collector-contrib/pulls?q=is%3Apr+author%3ARajkaran-122) | Telemetry pipelines, file consumers and exporter reliability |
-| [OpenTelemetry C++](https://github.com/open-telemetry/opentelemetry-cpp/pulls?q=is%3Apr+author%3ARajkaran-122) | SDK compatibility, build systems and platform-specific fixes |
 | [OpenTelemetry Demo](https://github.com/open-telemetry/opentelemetry-demo/pulls?q=is%3Apr+author%3ARajkaran-122) | Authentication, telemetry regression detection and service integration |
 
 [Explore my upstream pull requests](https://github.com/pulls?q=is%3Apr+author%3ARajkaran-122+-user%3ARajkaran-122)
