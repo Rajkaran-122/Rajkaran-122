@@ -1,12 +1,12 @@
 <div align="center">
-  <img width="100%" alt="Rajkaran Yadav — Software Engineering" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:163b65,100:0969da&height=200&section=header&text=Rajkaran%20Yadav&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineering%20%7C%20Open%20Source%20%7C%20Distributed%20Systems&descAlignY=58&descSize=16"/>
+  <img width="100%" alt="Rajkaran Yadav — Software Engineering" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:171717&height=190&section=header&text=RAJKARAN%20YADAV&fontSize=42&fontColor=ffffff&fontAlignY=40&desc=SOFTWARE%20ENGINEERING%20%2F%20DISTRIBUTED%20SYSTEMS%20%2F%20OPEN%20SOURCE&descAlignY=65&descSize=13&descColor=b3b3b3"/>
   
-  [![Portfolio](https://img.shields.io/badge/Portfolio-0969DA?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-raaj-new.vercel.app)
-  [![LeetCode](https://img.shields.io/badge/LeetCode-20232A?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/Rajkaran_122/)
-  [![Open Source](https://img.shields.io/badge/Open%20Source-20232A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pulls?q=is%3Apr+author%3ARajkaran-122+-user%3ARajkaran-122)
+  [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-raaj-new.vercel.app)
+  [![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/Rajkaran_122/)
+  [![Open Source](https://img.shields.io/badge/Open%20Source-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pulls?q=is%3Apr+author%3ARajkaran-122+-user%3ARajkaran-122)
 </div>
 
-## About me
+## 01 / Engineering profile
 
 I'm a Computer Science undergraduate and software developer interested in building reliable, scalable systems. I enjoy working on backend infrastructure, distributed systems, observability, and developer tooling.
 
@@ -15,7 +15,7 @@ I'm a Computer Science undergraduate and software developer interested in buildi
 - **Problem solving:** Data structures, algorithms and competitive programming.
 - **Career:** Open to software engineering internships and new-grad SDE opportunities.
 
-## Open source engineering
+## 02 / Open source engineering
 
 I work on real-world issues involving telemetry reliability, specification compliance, concurrency, regression tests and CI/CD. Explore my pull requests and their review history below.
 
@@ -28,7 +28,7 @@ I work on real-world issues involving telemetry reliability, specification compl
 
 [View merged upstream pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ARajkaran-122+-user%3ARajkaran-122)
 
-## Selected engineering projects
+## 03 / Selected projects
 
 | Project | What it solves | Technology |
 | :--- | :--- | :--- |
@@ -38,17 +38,18 @@ I work on real-world issues involving telemetry reliability, specification compl
 | [SymptoMap](https://github.com/Rajkaran-122/Symptomap_2_python) | Disease surveillance, geospatial analytics and AI-assisted insights | FastAPI · React · PostgreSQL |
 | [Data Analyst Platform](https://github.com/Rajkaran-122/data-analyst-depth) | Dataset ingestion, SQL analytics and interactive dashboards | Python · DuckDB · React |
 
-## Technical toolkit
+## 04 / Technical expertise
 
-<div align="center">
-  <img alt="Languages: Java, Python, JavaScript, TypeScript" src="https://skillicons.dev/icons?i=java,py,js,ts&theme=dark"/>
-  <br/>
-  <img alt="Frameworks: Spring, FastAPI, React, Next.js" src="https://skillicons.dev/icons?i=spring,fastapi,react,nextjs&theme=dark"/>
-  <br/>
-  <img alt="Infrastructure: Docker, Kubernetes, Kafka, Redis, PostgreSQL, MongoDB, Git, GitHub Actions" src="https://skillicons.dev/icons?i=docker,kubernetes,kafka,redis,postgres,mongodb,git,githubactions&theme=dark"/>
-</div>
+| Domain | Technologies |
+| :--- | :--- |
+| Languages | Java · Python · JavaScript · SQL |
+| Backend | Spring Boot · FastAPI · REST APIs · Microservices |
+| Frontend | React · Next.js |
+| Infrastructure | Docker · Kubernetes · Kafka · GitHub Actions |
+| Data | PostgreSQL · Redis · MongoDB · DuckDB |
+| Fundamentals | DSA · OOP · DBMS · Operating Systems · System Design |
 
-## Engineering interests
+## 05 / Engineering interests
 
 ```text
 Distributed Systems    |  Concurrency, consistency, fault tolerance
@@ -57,12 +58,12 @@ Observability          |  Traces, metrics, logs, OpenTelemetry
 Software Quality       |  Testing, code review, CI/CD
 ```
 
-## GitHub activity
+## 06 / Contribution activity
 
 <div align="center">
   <img src="./profile/github-stats.svg" alt="GitHub statistics"/>
   <br/>
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="100%"/>
+  <details><summary>3D contribution graph</summary><br/><img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="100%"/></details>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/github-snake-dark.svg"/>
     <source media="(prefers-color-scheme: light)" srcset="./profile/github-snake.svg"/>
@@ -76,8 +77,8 @@ Software Quality       |  Testing, code review, CI/CD
 
 **Build reliable software. Solve meaningful problems. Contribute upstream.**
 
-<img src="https://komarev.com/ghpvc/?username=Rajkaran-122&label=Profile%20Views&color=0969da&style=flat" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=Rajkaran-122&label=Profile%20Views&color=000000&style=flat" alt="Profile views"/>
 
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:0969da&height=100&section=footer"/>
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:171717&height=24&section=footer"/>
 
 </div>
