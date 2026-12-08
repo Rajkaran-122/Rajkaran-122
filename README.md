@@ -13,7 +13,7 @@ Building reliable software, cloud-native infrastructure, and developer tooling.
 
 <div align="center">
 
-## About me
+# About me
 
 </div>
 
