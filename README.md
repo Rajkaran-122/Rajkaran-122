@@ -55,6 +55,9 @@ I'm a Computer Science undergraduate and software engineer from India, intereste
     <img src="./profile-3d-contrib/profile-night-green.svg" alt="GitHub 3D contribution graph" width="100%" />
   </details>
 
+---
+---
+
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./profile/github-snake.svg" />
