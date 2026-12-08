@@ -1,6 +1,9 @@
 <div align="center">
 
-# Rajkaran Yadav
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&amp;weight=800&amp;size=56&amp;duration=2800&amp;pause=5000&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=850&amp;height=100&amp;lines=Rajkaran+Yadav&amp;color=FFFFFF" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&amp;weight=800&amp;size=56&amp;duration=2800&amp;pause=5000&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=850&amp;height=100&amp;lines=Rajkaran+Yadav&amp;color=171717" alt="Rajkaran Yadav" width="850" />
+</picture>
 
 **Software Engineer · Open Source Contributor · Backend & Distributed Systems**
 
