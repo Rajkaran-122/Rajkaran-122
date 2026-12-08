@@ -6,15 +6,16 @@
 
 Building reliable software, cloud-native infrastructure, and developer tooling.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=vercel&logoColor=white)](https://portfolio-raaj-new.vercel.app)
-[![Upstream PRs](https://img.shields.io/badge/Upstream_PRs-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ARajkaran-122+-user%3ARajkaran-122)
-[![LeetCode](https://img.shields.io/badge/LeetCode-111111?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/Rajkaran_122/)
 
 </div>
 
 ---
 
+<div align="center">
+
 ## About me
+
+</div>
 
 I'm a Computer Science undergraduate and software engineer from India, interested in building scalable backend services, distributed systems and observability infrastructure.
 
@@ -23,7 +24,12 @@ I'm a Computer Science undergraduate and software engineer from India, intereste
 - Interested in software reliability, concurrency, system design and performance engineering.
 - Open to software engineering opportunities and open-source collaboration.
 
+<div align="center">
+  
 ## Open source contributions
+
+</div>
+
 
 I contribute to established infrastructure projects, focusing on correctness, compatibility, testing and production reliability. The links below go directly to my upstream pull requests.
 
@@ -35,7 +41,12 @@ I contribute to established infrastructure projects, focusing on correctness, co
 | [Elasticsearch](https://github.com/elastic/elasticsearch/pulls?q=is%3Apr+author%3ARajkaran-122) | Query correctness, Watcher scheduling and regression fixes |
 | [Podman](https://github.com/podman-container-tools/podman/pulls?q=is%3Apr+author%3ARajkaran-122) | Container compatibility APIs, machine connectivity and CLI improvements |
 
+<div align="center">
+  
 ### Selected merged contributions
+
+</div>
+
 
 | Contribution | Engineering impact |
 | :--- | :--- |
@@ -44,7 +55,12 @@ I contribute to established infrastructure projects, focusing on correctness, co
 | [Elasticsearch #156849](https://github.com/elastic/elasticsearch/pull/156849) | Retries snapshot history indexing after rejected execution. |
 | [Podman #30171](https://github.com/podman-container-tools/podman/pull/30171) | Exposes firewall backend information through the compatibility API. |
 
+<div align="center">
+
 ## Featured engineering work
+
+</div>
+
 
 | Project | Engineering focus | Stack |
 | :--- | :--- | :--- |
@@ -54,7 +70,11 @@ I contribute to established infrastructure projects, focusing on correctness, co
 | [SymptoMap](https://github.com/Rajkaran-122/Symptomap_2_python) | Real-time disease intelligence and geospatial analytics | FastAPI · React · PostgreSQL |
 | [Data Analyst Automation](https://github.com/Rajkaran-122/data-analyst-depth) | Data ingestion, SQL analytics and interactive dashboards | Python · FastAPI · DuckDB · React |
 
+<div align="center">
+  
 ## Technical focus
+</div>
+
 
 **Languages:** Java · Python · JavaScript · SQL
 
@@ -65,6 +85,10 @@ I contribute to established infrastructure projects, focusing on correctness, co
 **Data & observability:** Redis · PostgreSQL · MongoDB · OpenTelemetry · Elasticsearch
 
 **Fundamentals:** Data structures & algorithms · OOP · Concurrency · System design · CI/CD
+
+<div align="center">
+
+</div>
 
 ## GitHub activity
 
