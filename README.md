@@ -29,8 +29,11 @@ I'm a Computer Science undergraduate and software engineer from India, intereste
 
 </div>
 
+<div align="center">
+
 ## GitHub activity
 
+</div>
 <div align="center">
 
   <img src="./profile/github-stats.svg" alt="GitHub statistics" />
