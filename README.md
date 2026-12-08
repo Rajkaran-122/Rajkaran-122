@@ -17,6 +17,8 @@ Building reliable software, cloud-native infrastructure, and developer tooling.
 
 </div>
 
+---
+
 I'm a Computer Science undergraduate and software engineer from India, interested in building scalable backend services, distributed systems and observability infrastructure.
 
 - Contributing to the OpenTelemetry ecosystem across SDKs, collectors and reference applications.
@@ -28,12 +30,16 @@ I'm a Computer Science undergraduate and software engineer from India, intereste
 <div align="center">
 
 </div>
+---
 
 <div align="center">
 
 ## GitHub activity
 
 </div>
+
+---
+
 <div align="center">
 
   <img src="./profile/github-stats.svg" alt="GitHub statistics" />
