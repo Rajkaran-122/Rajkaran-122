@@ -7,7 +7,7 @@
 Building reliable software, cloud-native infrastructure, and developer tooling.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=vercel&logoColor=white)](https://portfolio-raaj-new.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/Rajkaran-122)
+[![Upstream PRs](https://img.shields.io/badge/Upstream_PRs-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ARajkaran-122+-user%3ARajkaran-122)
 [![LeetCode](https://img.shields.io/badge/LeetCode-111111?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/Rajkaran_122/)
 
 </div>
@@ -35,12 +35,20 @@ I contribute to established infrastructure projects, focusing on correctness, co
 | [Elasticsearch](https://github.com/elastic/elasticsearch/pulls?q=is%3Apr+author%3ARajkaran-122) | Query correctness, Watcher scheduling and regression fixes |
 | [Podman](https://github.com/podman-container-tools/podman/pulls?q=is%3Apr+author%3ARajkaran-122) | Container compatibility APIs, machine connectivity and CLI improvements |
 
-**Selected merged contributions:** [OpenTelemetry Kotlin — logging behavior](https://github.com/open-telemetry/opentelemetry-kotlin/pull/1447) · [OpenTelemetry Demo — Kafka TLS/SASL](https://github.com/open-telemetry/opentelemetry-demo/pull/4262) · [Podman — compatibility API](https://github.com/podman-container-tools/podman/pull/30171)
+### Selected merged contributions
 
-## Selected projects
+| Contribution | Engineering impact |
+| :--- | :--- |
+| [OpenTelemetry Kotlin #1447](https://github.com/open-telemetry/opentelemetry-kotlin/pull/1447) | Preserves user-supplied logging attributes when recording exceptions. |
+| [OpenTelemetry Demo #4262](https://github.com/open-telemetry/opentelemetry-demo/pull/4262) | Adds Kafka TLS and SASL authentication support to the accounting service. |
+| [Elasticsearch #156849](https://github.com/elastic/elasticsearch/pull/156849) | Retries snapshot history indexing after rejected execution. |
+| [Podman #30171](https://github.com/podman-container-tools/podman/pull/30171) | Exposes firewall backend information through the compatibility API. |
+
+## Featured engineering work
 
 | Project | Engineering focus | Stack |
 | :--- | :--- | :--- |
+| [Distributed Job Scheduler](https://github.com/Rajkaran-122/distributed_job_scheduler) | Durable scheduling, distributed claiming, worker leases and retries | Java · Spring Boot · PostgreSQL · Redis |
 | [Distributed Rate Limiter](https://github.com/Rajkaran-122/distributed_rate_limiter) | Distributed throttling, atomic operations and concurrent access | Java · Spring Boot · Redis · Docker |
 | [Autonomous Microservices](https://github.com/Rajkaran-122/Autonomous-_microservices) | Event-driven incident analysis and recovery workflows | Java · Spring Boot · Kafka · Kubernetes |
 | [SymptoMap](https://github.com/Rajkaran-122/Symptomap_2_python) | Real-time disease intelligence and geospatial analytics | FastAPI · React · PostgreSQL |
@@ -64,7 +72,10 @@ I contribute to established infrastructure projects, focusing on correctness, co
 
   <img src="./profile/github-stats.svg" alt="GitHub statistics" />
 
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="GitHub 3D contribution graph" width="100%" />
+  <details>
+    <summary>3D contribution graph</summary>
+    <img src="./profile-3d-contrib/profile-night-green.svg" alt="GitHub 3D contribution graph" width="100%" />
+  </details>
 
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/github-snake-dark.svg" />
