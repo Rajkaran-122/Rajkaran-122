@@ -22,7 +22,6 @@ Building reliable software, cloud-native infrastructure, and developer tooling.
 </div>
 
 ---
----
 
 I'm a Computer Science undergraduate and software engineer from India, interested in building scalable backend services, distributed systems and observability infrastructure.
 
@@ -45,7 +44,6 @@ I'm a Computer Science undergraduate and software engineer from India, intereste
 
 </div>
 
----
 ---
 
 <div align="center">
