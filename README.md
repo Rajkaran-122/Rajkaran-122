@@ -41,7 +41,7 @@ I'm a Computer Science undergraduate and software engineer from India, intereste
 
 <div align="center">
 
-## GitHub activity
+# GitHub activity
 
 </div>
 
