@@ -25,7 +25,7 @@ Building reliable software, cloud-native infrastructure, and developer tooling.
 
 I'm a Computer Science undergraduate and software engineer from India, interested in building scalable backend services, distributed systems and observability infrastructure.
 
-- Contributing to the OpenTelemetry ecosystem across SDKs, collectors and reference applications.
+- Contributing to the OpenTelemetry ecosystem across SDKs, collectors reference applications , elasticsearch , podman , containers- crun and AWS .
 - Experienced in Java, Spring Boot, Python, REST APIs, microservices and cloud-native development.
 - Interested in software reliability, concurrency, system design and performance engineering.
 - Open to software engineering opportunities and open-source collaboration.
